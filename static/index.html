@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tone Trainer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="wordmark">汉语聆调 <span>Tone Trainer</span></div>
+    <div class="mode-toggle">
+      <button id="mode-tone" class="active">Tones</button>
+      <button id="mode-pinyin">Pinyin</button>
+    </div>
+  </header>
+
+  <div class="card">
+    <button class="seal-button" id="play-btn" title="Play audio">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+    <div class="hint" id="hint">Tap the seal to listen, then pick the tone</div>
+
+    <div class="reveal" id="reveal"></div>
+
+    <div class="options" id="options"></div>
+
+    <div class="feedback" id="feedback"></div>
+    <button class="next-btn" id="next-btn">Next word →</button>
+  </div>
+
+  <div class="stats" id="stats">
+    <h2>Your progress</h2>
+    <div id="stats-body" class="empty-stats">Answer a few questions to see your stats here.</div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
